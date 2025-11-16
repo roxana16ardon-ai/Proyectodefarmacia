@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|c:\\users\\jts\\source\\repos\\facturacion de farmacia\\facturacion de farmacia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|solutionrelative:facturacion de farmacia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|c:\\users\\jts\\source\\repos\\facturacion de farmacia\\facturacion de farmacia\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|solutionrelative:facturacion de farmacia\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|c:\\users\\jts\\source\\repos\\facturacion de farmacia\\facturacion de farmacia\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|solutionrelative:facturacion de farmacia\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|c:\\users\\jts\\source\\repos\\facturacion de farmacia\\facturacion de farmacia\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|solutionrelative:facturacion de farmacia\\medicamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5612BF47-9832-4A80-AD22-79F4A40951CC}|Facturacion de farmacia\\Facturacion de farmacia.csproj|c:\\users\\jts\\desktop\\facturacion de farmacia.csproj||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Program.cs",
+              "RelativeDocumentMoniker": "Facturacion de farmacia\\Program.cs",
+              "ToolTip": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Program.cs",
+              "RelativeToolTip": "Facturacion de farmacia\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAuwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T22:10:25.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Factura.cs",
+              "RelativeDocumentMoniker": "Facturacion de farmacia\\Factura.cs",
+              "ToolTip": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Factura.cs",
+              "RelativeToolTip": "Facturacion de farmacia\\Factura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T15:02:20.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Medicamento.cs",
+              "DocumentMoniker": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Medicamento.cs",
+              "RelativeDocumentMoniker": "Facturacion de farmacia\\Medicamento.cs",
+              "ToolTip": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Medicamento.cs",
+              "RelativeToolTip": "Facturacion de farmacia\\Medicamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:58:17.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Facturacion de farmacia.csproj",
+              "DocumentMoniker": "C:\\Users\\JTS\\Desktop\\Facturacion de farmacia.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desktop\\Facturacion de farmacia.csproj",
+              "ToolTip": "C:\\Users\\JTS\\Desktop\\Facturacion de farmacia.csproj",
+              "RelativeToolTip": "..\\..\\..\\Desktop\\Facturacion de farmacia.csproj",
+              "ViewState": "AgIAABsAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-09T14:58:05.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Cliente.cs",
+              "RelativeDocumentMoniker": "Facturacion de farmacia\\Cliente.cs",
+              "ToolTip": "C:\\Users\\JTS\\source\\repos\\Facturacion de farmacia\\Facturacion de farmacia\\Cliente.cs",
+              "RelativeToolTip": "Facturacion de farmacia\\Cliente.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T14:57:09.381Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

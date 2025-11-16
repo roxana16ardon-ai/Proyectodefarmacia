@@ -1,0 +1,4 @@
+C:\Users\JTS\source\repos\Facturacion de farmacia\Facturacion de farmacia\obj\Debug\net8.0\Facturacion de farmacia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JTS\source\repos\Facturacion de farmacia\Facturacion de farmacia\obj\Debug\net8.0\Facturacion de farmacia.AssemblyInfoInputs.cache
+C:\Users\JTS\source\repos\Facturacion de farmacia\Facturacion de farmacia\obj\Debug\net8.0\Facturacion de farmacia.AssemblyInfo.cs
+C:\Users\JTS\source\repos\Facturacion de farmacia\Facturacion de farmacia\obj\Debug\net8.0\Facturacion de farmacia.csproj.CoreCompileInputs.cache
